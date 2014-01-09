@@ -7,4 +7,4 @@ Welcome to the ykstorage wiki!
 * [[put, get, deleteのインターフェース検討]]
 * [[ファイルのマッピング情報の検討]]
 * [[ロギング検討]]
-* [[TODO]]
+* [[8-9月の予定]]
